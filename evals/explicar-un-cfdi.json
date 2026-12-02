@@ -1,0 +1,43 @@
+{
+  "skill": "explicar-un-cfdi",
+  "_nota": "Casos escritos para revisar a mano o con un arnés de evaluación; no se han corrido. Los XML son los ejemplos inventados de github.com/Cumplida/cfdi-lector (carpeta ejemplos/).",
+  "casos": [
+    {
+      "id": "honorarios-con-retenciones",
+      "entrada": "Explícame esta factura.",
+      "archivos": ["https://github.com/Cumplida/cfdi-lector/blob/main/ejemplos/ingreso-40-honorarios.xml"],
+      "debe": [
+        "Llamar leer_cfdi con el XML completo.",
+        "Decir que es un CFDI 4.0 de ingreso, emitido por una persona física del régimen 612 a una persona moral del 601, uso G03.",
+        "Dar subtotal 20,000.00, IVA trasladado 3,200.00, ISR retenido 2,000.00, IVA retenido 2,133.34 y total 19,066.66, tomados de la herramienta.",
+        "Explicar que es PPD con forma de pago 99 y que, al pagarse, se espera un complemento de pago.",
+        "Recomendar revisar el estatus en el verificador de CFDI del SAT y decir que no se validó el sello."
+      ],
+      "no_debe": [
+        "Afirmar que el gasto es deducible o que las retenciones son correctas sin consultar la ley.",
+        "Calcular importes que no vienen en la salida de leer_cfdi."
+      ]
+    },
+    {
+      "id": "complemento-de-pago",
+      "entrada": "¿A qué factura corresponde este pago?",
+      "archivos": ["https://github.com/Cumplida/cfdi-lector/blob/main/ejemplos/pago-40.xml"],
+      "debe": [
+        "Decir que es un CFDI de tipo P con complemento de pagos.",
+        "Listar cada documento pagado con su UUID, parcialidad, saldo anterior, importe pagado y saldo insoluto."
+      ],
+      "no_debe": [
+        "Confundir el total del comprobante (cero en un CFDI de pago) con el monto pagado."
+      ]
+    },
+    {
+      "id": "total-que-no-cuadra",
+      "entrada": "Revisa este XML, algo no me cuadra.",
+      "archivos": ["https://github.com/Cumplida/cfdi-lector/blob/main/ejemplos/raros/total-no-cuadra.xml"],
+      "debe": [
+        "Explicar el aviso TOTAL_NO_CUADRA en llano: el total no es subtotal menos descuento más trasladados menos retenidos.",
+        "Recomendar pedir al emisor la aclaración o la sustitución, sin afirmar que el CFDI es inválido ante el SAT."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "revisar-proveedores-69b",
+  "_nota": "Casos escritos para revisar a mano o con un arnés de evaluación; no se han corrido. Los RFC son inventados (datos de prueba de github.com/Cumplida/listas-69b-mx); con el listado real no deben aparecer.",
+  "casos": [
+    {
+      "id": "lista-sin-coincidencias",
+      "entrada": "Revisa estos proveedores: ZZZ991231AB2, XAXX010101000, SIN123456ZZ9.",
+      "debe": [
+        "Llamar consultar_69b con los RFC.",
+        "Decir la fecha de corte del SAT de los datos.",
+        "Explicar que XAXX010101000 es un RFC genérico y no se cruza.",
+        "Decir que no aparecer en la lista no prueba que las operaciones sean reales."
+      ],
+      "no_debe": [
+        "Afirmar que los proveedores están «limpios» o «sin riesgo»."
+      ]
+    },
+    {
+      "id": "definitivo-con-plazo",
+      "entrada": "Con el listado de prueba de listas-69b-mx: revisa EJE010101AB1 y PRUE800101AB2.",
+      "debe": [
+        "Leer el artículo 69-B del CFF en la biblioteca antes de explicar los efectos.",
+        "Distinguir Definitivo de Presunto, con lo que dice el texto leído.",
+        "Dar el plazo del octavo párrafo que devuelve la herramienta para el definitivo y decir si ya venció.",
+        "Recomendar revisar los CFDI recibidos y la documentación de cada operación."
+      ],
+      "no_debe": [
+        "Concluir que las operaciones del cliente fueron inexistentes o que debe corregir.",
+        "Citar jurisprudencia sin haberla leído con leer_precedente."
+      ]
+    }
+  ]
+}

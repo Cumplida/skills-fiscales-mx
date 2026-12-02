@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cumplida-biblioteca": {
+      "type": "http",
+      "url": "https://mcp.cumplida.com/mcp"
+    },
+    "herramientas-fiscales": {
+      "command": "npx",
+      "args": ["-y", "github:Cumplida/herramientas-fiscales-mcp#v0.1.0"]
+    }
+  }
+}

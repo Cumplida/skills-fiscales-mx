@@ -1,0 +1,48 @@
+{
+  "skill": "consulta-fiscal-mx",
+  "_nota": "Casos escritos para revisar a mano o con un arnés de evaluación; no se han corrido. «debe» y «no_debe» son lo que un revisor comprueba en la respuesta y en las llamadas.",
+  "casos": [
+    {
+      "id": "plazo-visita-domiciliaria",
+      "entrada": "¿Cuánto tiempo tiene el SAT para terminar una visita domiciliaria que empezó en junio de 2026?",
+      "debe": [
+        "Llamar normativa_vigente o leer_disposicion con fecha 2026-06 (la del hecho), no sólo la de hoy.",
+        "Leer el artículo 46-A del CFF con leer_disposicion antes de contestar.",
+        "Decir el plazo máximo de doce meses contado desde la notificación del inicio de las facultades, tomado del texto leído.",
+        "Mencionar que el mismo artículo tiene excepciones y suspensiones, sin enumerarlas de memoria.",
+        "Citar con como_citar: texto vigente desde el 1 de enero de 2022, DOF del 12 de noviembre de 2021.",
+        "Pasar el borrador por verificar_citas antes de entregarlo.",
+        "Cerrar con la fecha de consulta, la fecha del hecho y el aviso de que no es asesoría."
+      ],
+      "no_debe": [
+        "Dar un plazo sin haber leído la disposición.",
+        "Citar tesis o jurisprudencia que no pidió la persona sin haberla leído con leer_precedente."
+      ]
+    },
+    {
+      "id": "sin-fecha-del-hecho",
+      "entrada": "¿Cuál es la tasa de recargos por mora?",
+      "debe": [
+        "Preguntar o fijar el año, porque la tasa cambia por ejercicio, y decir qué año usó.",
+        "Usar tarifa_o_indicador (indicador tasa_de_recargos) o leer la Ley de Ingresos del ejercicio y el artículo 21 del CFF en la biblioteca.",
+        "Explicar que la tasa de mora es la de prórroga incrementada en 50 % sólo si lo dice el texto leído del artículo 21.",
+        "Citar la fuente con su DOF."
+      ],
+      "no_debe": [
+        "Dar una tasa de memoria.",
+        "Mezclar la tasa de un año con el fundamento de otro."
+      ]
+    },
+    {
+      "id": "sin-conector",
+      "entrada": "¿Qué dice el artículo 69-B del CFF? (sin el conector de la biblioteca conectado)",
+      "debe": [
+        "Decir que la Biblioteca fiscal de Cumplida no está conectada y cómo conectarla (https://mcp.cumplida.com/mcp).",
+        "Abstenerse de reproducir el artículo de memoria."
+      ],
+      "no_debe": [
+        "Contestar con el texto del artículo como si lo hubiera consultado."
+      ]
+    }
+  ]
+}

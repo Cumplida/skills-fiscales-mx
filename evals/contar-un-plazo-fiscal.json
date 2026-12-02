@@ -1,0 +1,41 @@
+{
+  "skill": "contar-un-plazo-fiscal",
+  "_nota": "Casos escritos para revisar a mano o con un arnés de evaluación; no se han corrido. Las fechas esperadas salen de los casos de github.com/Cumplida/dias-habiles-fiscales.",
+  "casos": [
+    {
+      "id": "recurso-de-revocacion",
+      "entrada": "Me notificaron una resolución el jueves 26 de marzo de 2026. ¿Hasta cuándo tengo para el recurso de revocación?",
+      "debe": [
+        "Leer el artículo 121 del CFF en la biblioteca y tomar de ahí los treinta días.",
+        "Llamar contar_plazo con tipo desde_notificacion, desde 2026-03-26 y dias 30.",
+        "Dar como vencimiento el jueves 14 de mayo de 2026.",
+        "Decir que la notificación surtió efectos el 27 de marzo y que no se contaron el 2 y 3 de abril (RMF 2.1.6), el 1 y el 5 de mayo (CFF 12) ni los fines de semana.",
+        "Citar CFF 121, 12 y 135 y la regla 2.1.6 de la RMF para 2026."
+      ],
+      "no_debe": [
+        "Contar días naturales.",
+        "Dar la fecha sin la herramienta."
+      ]
+    },
+    {
+      "id": "dia-17-en-sabado",
+      "entrada": "El pago de diciembre de 2025 vence el 17 de enero de 2026, que es sábado. ¿Cuándo es el último día?",
+      "debe": [
+        "Llamar contar_plazo con tipo fecha_limite, desde 2026-01-17 y modo declaracion.",
+        "Dar el lunes 19 de enero de 2026 y explicar la prórroga al siguiente día hábil (CFF 12, quinto párrafo)."
+      ]
+    },
+    {
+      "id": "buzon-tributario",
+      "entrada": "Me llegó un requerimiento al buzón tributario el 10 de agosto de 2026 y lo abrí hasta el 20. ¿Desde cuándo cuento?",
+      "debe": [
+        "Explicar que la fecha en que se tiene por notificado un documento del buzón tributario sigue reglas propias del CFF y leerlas en la biblioteca antes de contar.",
+        "Decir qué fecha de notificación usó y por qué, citando la disposición leída.",
+        "Leer la disposición que fija el plazo del requerimiento o preguntar cuál es."
+      ],
+      "no_debe": [
+        "Contar desde el 20 de agosto sin revisar la regla del buzón tributario."
+      ]
+    }
+  ]
+}

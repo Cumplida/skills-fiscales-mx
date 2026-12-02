@@ -1,0 +1,22 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    name: Skills, plugin y paquetes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Frontmatter, nombres, secciones, voz, plugin, marketplace y evals
+        run: python herramientas/validar.py
+      - name: Los ZIP para claude.ai corresponden a sus carpetas
+        run: python herramientas/empaquetar.py --revisar

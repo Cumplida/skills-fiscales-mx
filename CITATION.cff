@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usa este repositorio, cítelo como se indica aquí. Autor: Cumplida."
+title: "skills-fiscales-mx: skills para Claude sobre ley fiscal mexicana"
+abstract: "Cuatro skills para Claude (consulta de ley fiscal mexicana con la versión vigente a la fecha del hecho, explicar un CFDI, contar un plazo fiscal y revisar proveedores en el 69-B) que usan la Biblioteca fiscal de Cumplida y herramientas-fiscales-mcp."
+type: software
+authors:
+  - name: "Cumplida"
+    website: "https://cumplida.com"
+    email: "hola@cumplida.com"
+    city: "Zapopan"
+    region: "Jalisco"
+    country: "MX"
+version: "0.1.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/Cumplida/skills-fiscales-mx"
+url: "https://cumplida.com/conectores"
+keywords:
+  - "SAT"
+  - "México"
+  - "Claude"
+  - "Agent Skills"
+  - "CFDI"
+  - "69-B"

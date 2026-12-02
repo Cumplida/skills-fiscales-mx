@@ -1,0 +1,15 @@
+{
+  "name": "cumplida",
+  "description": "Herramientas abiertas de Cumplida para trabajo fiscal en México.",
+  "owner": {
+    "name": "Cumplida",
+    "email": "hola@cumplida.com"
+  },
+  "plugins": [
+    {
+      "name": "fiscal-mx",
+      "source": "./",
+      "description": "Consulta de ley fiscal mexicana con la ley vigente a la fecha del hecho, explicar un CFDI, contar un plazo fiscal y revisar proveedores en el 69-B, con la Biblioteca fiscal de Cumplida y herramientas-fiscales-mcp."
+    }
+  ]
+}

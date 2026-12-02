@@ -1,0 +1,22 @@
+{
+  "name": "fiscal-mx",
+  "version": "0.1.0",
+  "description": "Skills de ley fiscal mexicana de Cumplida: consulta con la ley vigente a la fecha del hecho, explicar un CFDI, contar un plazo fiscal y revisar proveedores en el 69-B. Trae la Biblioteca fiscal (remota) y herramientas-fiscales-mcp (local).",
+  "author": {
+    "name": "Cumplida",
+    "email": "hola@cumplida.com",
+    "url": "https://cumplida.com"
+  },
+  "homepage": "https://github.com/Cumplida/skills-fiscales-mx",
+  "repository": "https://github.com/Cumplida/skills-fiscales-mx",
+  "license": "MIT",
+  "keywords": [
+    "mexico",
+    "sat",
+    "impuestos",
+    "cfdi",
+    "ley-fiscal",
+    "69-b"
+  ],
+  "privacyPolicyUrl": "https://cumplida.com/legal/privacy-policy"
+}
